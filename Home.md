@@ -1,5 +1,13 @@
 Welcome to the Tympan_Library wiki!
 
+## Docs
+
+Getting Started docs are [here](https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan).
+
+The rest of the Wiki docs are [here](https://github.com/Tympan/Docs/wiki).
+
+WDRC Calculator is [here](https://tympan.github.io/Tympan_Library/WDRC_Plotter.html).
+
 ## Travis CI Integration 
 
 Tympan_Library uses [Travis](https://travis-ci.org) for continuous integration testing.  Detailed CI reports from the latest builds are found on [the Tympan_Library Travis page](https://travis-ci.org/Tympan/Tympan_Library).
