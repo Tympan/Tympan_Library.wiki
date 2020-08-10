@@ -6,7 +6,7 @@ Getting Started docs are [here](https://github.com/Tympan/Docs/wiki/Getting-Star
 
 The rest of the Wiki docs are [here](https://github.com/Tympan/Docs/wiki).
 
-WDRC Calculator is [here](https://tympan.github.io/Tympan_Library/WDRC_Plotter.html).
+WDRC Calculator is [here](https://tympan.github.io/Tympan_Library/WDRC_Plotter.html) with a slightly modified version for mobile [here](https://tympan.github.io/Tympan_Library/WDRC_Plotter_Mobile.html).
 
 ## Travis CI Integration 
 
