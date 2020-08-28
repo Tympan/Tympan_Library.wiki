@@ -8,6 +8,8 @@ The rest of the Wiki docs are [here](https://github.com/Tympan/Docs/wiki).
 
 WDRC Calculator is [here](https://tympan.github.io/Tympan_Library/WDRC_Plotter.html) with a slightly modified version for mobile [here](https://tympan.github.io/Tympan_Library/WDRC_Plotter_Mobile.html).
 
+The Web GUI for creating your own audio processing chain is [here](https://tympan.github.io/Tympan_Audio_Design_Tool/).
+
 ## Travis CI Integration 
 
 Tympan_Library uses [Travis](https://travis-ci.org) for continuous integration testing.  Detailed CI reports from the latest builds are found on [the Tympan_Library Travis page](https://travis-ci.org/Tympan/Tympan_Library).
