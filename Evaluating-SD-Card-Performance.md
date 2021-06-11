@@ -32,6 +32,7 @@ Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB 
 The middle column is the write speed (kB/sec), which is the relevant value for our desire to smoothly write audio.  If your values are a lot lower than these values, you will want to find better card.
 
 Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB on a Tympan RevE (Teensy 4.1):
+
     size,write,read
     bytes,KB/sec,KB/sec
     512,18153.43,22817.27
