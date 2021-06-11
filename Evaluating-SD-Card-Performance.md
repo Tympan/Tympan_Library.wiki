@@ -5,11 +5,11 @@ As of writing this (June 2021), we always use SanDisk Ultra 32GB or SanDisk Extr
 This document discusses different ways that one can evaluate whether the SD card that you have is good for writing audio.  There are many ways that SD cards can be evaluated.  We are not experts.  Please improve this list of techniques!
 
 
-# Properly Format your SD Card #
+## Properly Format your SD Card ##
 
 For best SD card performance in any device, you should ensure that your SD card is properly formatted.  Also, if you occasionally reformat your SD card, it will ensure that its performance stays high.  You should use the official SD formatting software, here: https://www.sdcard.org/downloads/formatter/.  No, really, this is important and it can have a huge impact!  Really!
 
-# Measure the Raw Write Speed
+## Measure the Raw Write Speed ##
 
 This is a short test, so it is not the best test for ensuring that you have good performance in the field.  But, if you show bad performance here, you will definitely have bad performance in the field.  So, make sure that your SD card shows good results!
 
@@ -30,7 +30,7 @@ Once it is compiled and on your Tympan, open the Serial Monitor.  You'll see tha
 The middle column is the write speed, which is the relevant value for our desire to smoothly write audio.  If your values are a lot lower than these values, you will want to find better card.
 
 
-# Make a Long Recording and Look for Hiccups
+## Make a Long Recording and Look for Hiccups ##
 
 This testing is a lot harder because a "hiccup" is an intermittent thing.  It is difficult to force hiccups to happen.  The hiccup is usually caused, I believe, by an unusually long latency between your hardware asking the SD card if it can start writing and the SD card replying with a "yes, go ahead!".  This can be a very short delay or a very long one.  And, it seems to be independent of how fast the actual write speed (as measured with the previous test) once it is able to get started.  You can have a super-fast write speed along with a super-long latency.  If the latency is too long, though, the Tympan will have run out of audio buffer, and you'll loose some audio.  You will have gotten a "hiccup".
 
