@@ -43,7 +43,7 @@ Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB 
     16384,19728.62,22950.80
     32768,18330.47,22955.00
 
-For this FIFO mode test, the RevE is about 20% faster than the RevD, which is great.  But, if you choose to do the DMA mode test instead of FIFO mode (again, I do not know which is a better representation of how Tympan writes audio), we see no difference in the write speed between the RevD and RevE.
+For this FIFO mode test, the RevE is about 20% faster than the RevD, which is great.  But, if you choose to do the DMA mode test instead of FIFO mode (again, I do not know which is a better representation of how Tympan writes audio), I aw no difference in the write speed between the RevD and RevE.  So, RevE is not necessarily faster in writing to SD than RevD; it depends upon the write mode.
 
 As another comparison, I looked at the write speed for the SanDisk Ultra to the SanDisk Extreme, both of which are pretty good cards.  In my test, I saw that the Extreme is about 20-30% faster in FIFO mode.  But, in DMA mode, I saw that the Extreme can be very different from the Ultra.  In some tests, the Extreme showed a write speed that was only 52% of the Ultra.  In another test, the Extreme showed 126% of the write speed of the Ultra.  Averaging across all tests, the Extreme in DMA mode had a write speed that was only 75% of the Ultra (ie, it was 25% slower). 
 
