@@ -1,6 +1,8 @@
 Writing audio to the SD card is very important to some users of the Tympan.  Everyone wants to be able to have confidence that the audio written to the SD card is continuous, with no drop-outs or other kinds of "hiccups".  It turns out that, as long as your Tympan sketch is not using 100% of the CPU, the most important factor for ensuring smooth writing to the SD card is the specific SD card that you use.  Low quality SD cards will not allow you to write audio smoothly.
 
-As of writing this (June 2021), we always use SanDisk Ultra 32GB or SanDisk Extreme 32GB.  These are what we have been using since 2018.  There may be better choices now.
+As of writing this (June 2021), we always use SanDisk Ultra 32GB or SanDisk Extreme 32GB.  The Ultra is what we have been using since 2018.  We started getting the Extreme recently when we had a hard time finding Ultra.  We've only ever used the 32GB version.
+
+There may be better choices now.
 
 This document discusses different ways that one can evaluate whether the SD card that you have is good for writing audio.  There are many ways that SD cards can be evaluated.  We are not experts.  Please improve this list of techniques!
 
