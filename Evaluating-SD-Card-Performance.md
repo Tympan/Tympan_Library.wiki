@@ -47,7 +47,7 @@ For this FIFO mode test, the RevE is about 20% faster than the RevD, which is gr
 
 As another comparison, I looked at the write speed for the SanDisk Ultra to the SanDisk Extreme, both of which are pretty good cards.  In my test, I saw that the Extreme is about 20-30% faster in FIFO mode.  But, in DMA mode, I saw that the Extreme can be very different from the Ultra.  In some tests, the Extreme showed a write speed that was only 52% of the Ultra.  In another test, the Extreme showed 126% of the write speed of the Ultra.  Averaging across all tests, the Extreme in DMA mode had a write speed that was only 75% of the Ultra (ie, it was 25% slower). 
 
-Which card is better?  It appears to be a complicated question.
+Which card is better?  It appears to be a complicated question.  Both cards, though, are way better than the five other cards that I tested in 2018.  Those other cards were showing write speeds that were much lower: ranging from 15% to 57% of the write speed of the Ultra, with the overall average being 35% the write speed of the Ultra.  So, yes, the choice of SD card can make a very large difference.
 
 ## Make a Long Recording and Look for Hiccups ##
 
