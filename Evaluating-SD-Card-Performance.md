@@ -15,7 +15,9 @@ This is a short test, so it is not the best test for ensuring that you have good
 
 With the latest Teensyduino (for me right now, that is V1.54 Beta #5), you get the SdFat library during the Teensyduino installation.  It comes with example sketches that let you test your SD card.  In the Arduino IDE, go **File->Examples->SdFat->TeensySdioDemo**.  If you are using a Tympan RevD (which is a Teensy 3.6), no changes to the sketch are necessary.  Simply compile and run it on your Tympan RevD.
 
-Once it is compiled and on your Tympan, open the Serial Monitor.  You'll see that it is offering you four choices.  I don't know which is best, but I choose the first or second option.  It then tries to read and write from the SD card using different sized packets.  Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB:
+Once it is compiled and on your Tympan, open the Serial Monitor.  You'll see that it is offering you four choices.  I don't know which is best, but I choose the first or second option.  It then tries to read and write from the SD card using different sized packets.  
+
+Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB:
 
     size,write,read
     bytes,KB/sec,KB/sec
