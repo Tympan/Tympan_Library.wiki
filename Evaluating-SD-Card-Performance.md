@@ -13,11 +13,11 @@ For best SD card performance in any device, you should ensure that your SD card 
 
 This is a short test, so it is not the best test for ensuring that you have good performance in the field.  But, if you show bad performance here, you will definitely have bad performance in the field.  So, make sure that your SD card shows good results!
 
-With the latest Teensyduino (for me right now, that is V1.54 Beta #5), you get the SdFat library during the Teensyduino installation.  It comes with example sketches that let you test your SD card.  In the Arduino IDE, go **File->Examples->SdFat->TeensySdioDemo**.  If you are using a Tympan RevD (which is a Teensy 3.6), no changes to the sketch are necessary.  Simply compile and run it on your Tympan RevD.
+With the latest Teensyduino (for me right now, that is V1.54 Beta #5), you get the SdFat library during the Teensyduino installation.  It comes with example sketches that let you test your SD card.  In the Arduino IDE, go **File->Examples->SdFat->TeensySdioDemo**.  If you are using a Tympan RevD (which is a Teensy 3.6) or a Tympan Reve (which is a Teensy 4.1), no changes to the sketch are necessary.  Simply compile and run.
 
 Once it is compiled and on your Tympan, open the Serial Monitor.  You'll see that it is offering you four choices.  I don't know which is best, but I choose the first or second option.  It then tries to read and write from the SD card using different sized packets.  
 
-Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB:
+Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB on a Tympan RevD (Teensy 3.6):
 
     size,write,read
     bytes,KB/sec,KB/sec
@@ -29,8 +29,20 @@ Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB:
     16384,13455.59,19388.90
     32768,13586.18,19412.46
 
-The middle column is the write speed, which is the relevant value for our desire to smoothly write audio.  If your values are a lot lower than these values, you will want to find better card.
+The middle column is the write speed (kB/sec), which is the relevant value for our desire to smoothly write audio.  If your values are a lot lower than these values, you will want to find better card.
 
+Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB on a Tympan RevE (Teensy 4.1):
+    size,write,read
+    bytes,KB/sec,KB/sec
+    512,18153.43,22817.27
+    1024,19680.30,22843.05
+    2048,21409.72,22901.17
+    4096,9049.92,22921.26
+    8192,19744.27,22942.01
+    16384,19728.62,22950.80
+    32768,18330.47,22955.00
+
+For this FIFO mode test, the RevE is about 20% faster than the RevD.  On the DMA mode test, however, there is no difference.  Similarly, when comparing the SanDisk Ultra to the Extreme, I'm seeing that the Extreme is about 20-30% faster in FIFO mode, but that the Extreme is 20-30% **slower** in DMA mode.
 
 ## Make a Long Recording and Look for Hiccups ##
 
