@@ -43,7 +43,9 @@ Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB 
     16384,19728.62,22950.8
     32768,18330.47,22955
 
-For this FIFO mode test, the RevE is about 20% faster than the RevD.  On the DMA mode test, however, there is no difference.  Similarly, when comparing the SanDisk Ultra to the Extreme, I'm seeing that the Extreme is about 20-30% faster in FIFO mode, but that the Extreme is 20-30% **slower** in DMA mode.
+For this FIFO mode test, the RevE is about 20% faster than the RevD, which is great.  On the DMA mode test, however, there is no difference in write speed between the RevD and RevE.
+
+Similarly, when comparing the SanDisk Ultra to the SanDisk Extreme, I'm seeing that the Extreme is about 20-30% faster in FIFO mode, but that the Extreme is 20-30% **slower** in DMA mode.
 
 ## Make a Long Recording and Look for Hiccups ##
 
