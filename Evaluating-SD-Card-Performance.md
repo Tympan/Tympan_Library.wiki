@@ -7,7 +7,7 @@ This document discusses different ways that one can evaluate whether the SD card
 
 ## Properly Format your SD Card ##
 
-For best SD card performance in any device, you should ensure that your SD card is properly formatted.  Also, if you occasionally reformat your SD card, it will ensure that its performance stays high.  You should use the official SD formatting software, here: https://www.sdcard.org/downloads/formatter/.  No, really, this is important and it can have a huge impact!  Really!
+For best SD card performance in any device, you should ensure that your SD card is properly formatted.  Also, if you occasionally reformat your SD card, it will ensure that its performance stays high.  You should use the official SD formatting software, here: https://www.sdcard.org/downloads/formatter/.  No, really, this is important.  It can have a huge impact on SD write performance!  Really!
 
 ## Measure the Raw Write Speed ##
 
