@@ -36,12 +36,12 @@ Here are the results that I get for "FIFO SDIO Mode" with my SanDisk Ultra 32GB 
     size,write,read
     bytes,KB/sec,KB/sec
     512,18153.43,22817.27
-    1024,19680.3,22843.05
+    1024,19680.30,22843.05
     2048,21409.72,22901.17
     4096,9049.92,22921.26
     8192,19744.27,22942.01
-    16384,19728.62,22950.8
-    32768,18330.47,22955
+    16384,19728.62,22950.80
+    32768,18330.47,22955.00
 
 For this FIFO mode test, the RevE is about 20% faster than the RevD, which is great.  On the DMA mode test, however, there is no difference in write speed between the RevD and RevE.
 
