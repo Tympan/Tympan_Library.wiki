@@ -36,5 +36,5 @@ Setting build_flags equal to `-D USB_EVERYTHING` is equivalent to setting the US
 
 Useful links:
 * [PlatformIO teensy platform](https://github.com/platformio/platform-teensy), a.k.a. `framework-arduinoteensy`
-* PlatformIO [migration from 3.x to 4.0](https://docs.platformio.org/en/latest/migration.html)
+* PlatformIO [migration from 4.x to 5.0](https://docs.platformio.org/en/latest/migration.html)
 
