@@ -2,7 +2,7 @@ Welcome to the Tympan_Library wiki!
 
 ## Docs
 
-Getting Started docs are [here](https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan).
+Getting Started docs are [here](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan).
 
 The rest of the Wiki docs are [here](https://github.com/Tympan/Docs/wiki).
 
